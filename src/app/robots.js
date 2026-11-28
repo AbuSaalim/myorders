@@ -4,7 +4,7 @@ export default function robots() {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/'],
+        disallow: ['/api/', '/myorders/', '/myorders'],
       },
       {
         // Explicitly granting full access to major AI Crawlers & LLM Bots

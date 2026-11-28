@@ -19,11 +19,17 @@ export const metadata = {
     canonical: "https://www.companyprofiledesign.in/myorders/",
   },
   robots: {
-    index: true,
-    follow: true,
-    "max-image-preview": "large",
-    "max-snippet": -1,
-    "max-video-preview": -1,
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+      noimageindex: true,
+      "max-video-preview": -1,
+      "max-image-preview": "none",
+      "max-snippet": -1,
+    },
   },
   openGraph: {
     locale: "en_IN",
