@@ -46,20 +46,20 @@ const portfolioImages = [
     alt: "Luxury Real Estate & Penthouse Development Profile",
     title: "Luxury Real Estate & Penthouse",
   },
-  {
-    id: 7,
-    src: "/assets/images/portfolio/7.webp",
-    insideSrc: "/assets/images/portfolio-inside/7.webp",
-    alt: "Global Logistics & Freight Supply Chain Profile",
-    title: "Global Logistics & Supply Chain",
-  },
-  {
-    id: 8,
-    src: "/assets/images/portfolio/8.webp",
-    insideSrc: "/assets/images/portfolio-inside/8.webp",
-    alt: "Creative Agency & Brand Identity Profile",
-    title: "Creative Agency & Brand Identity",
-  },
+  // {
+  //   id: 7,
+  //   src: "/assets/images/portfolio/7.webp",
+  //   insideSrc: "/assets/images/portfolio-inside/7.webp",
+  //   alt: "Global Logistics & Freight Supply Chain Profile",
+  //   title: "Global Logistics & Supply Chain",
+  // },
+  // {
+  //   id: 8,
+  //   src: "/assets/images/portfolio/8.webp",
+  //   insideSrc: "/assets/images/portfolio-inside/8.webp",
+  //   alt: "Creative Agency & Brand Identity Profile",
+  //   title: "Creative Agency & Brand Identity",
+  // },
 ];
 
 const LandingPortfolio = () => {

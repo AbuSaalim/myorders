@@ -1,6 +1,7 @@
 import React from "react";
 import LandingHero from "@/app/Components/LandingPage/LandingHero";
 import LandingClientLogos from "@/app/Components/LandingPage/LandingClientLogos";
+import LandingVideoShowcase from "@/app/Components/LandingPage/LandingVideoShowcase";
 import LandingPricing from "@/app/Components/LandingPage/LandingPricing";
 import LandingFaq from "@/app/Components/LandingPage/LandingFaq";
 import LandingIndustries from "@/app/Components/LandingPage/LandingIndustries";
@@ -207,6 +208,7 @@ const myOrders = () => {
       />
       <LandingHero />
       <LandingClientLogos />
+      <LandingVideoShowcase />
       <LandingPricing />
       <LandingPortfolio />
       <LandingFaq /> 
